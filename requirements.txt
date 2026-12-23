@@ -1,0 +1,7 @@
+fastapi[standard]
+sqlalchemy>=2.0
+python-jose
+passlib
+# passlib 1.7.4 does not work with bcrypt 5, so the version is pinned
+bcrypt==4.0.1
+pytest
